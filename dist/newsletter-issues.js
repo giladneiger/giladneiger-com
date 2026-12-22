@@ -1,5 +1,54 @@
 window.NEWSLETTER_ISSUES = [
   {
+    "number": 38,
+    "date": "2026-12-17",
+    "title": "My agent wrote a handover doc for its replacement",
+    "url": "newsletters/issue-38.html",
+    "language": "he"
+  },
+  {
+    "number": 37,
+    "date": "2026-12-10",
+    "title": "74 minutes inside the SSO server: the attacker already works with an agent",
+    "url": "newsletters/issue-37.html",
+    "language": "he"
+  },
+  {
+    "number": 36,
+    "date": "2026-12-03",
+    "title": "Who's threatening encryption? Not just quantum computers.",
+    "url": "newsletters/issue-36.html",
+    "language": "he"
+  },
+  {
+    "number": 35,
+    "date": "2026-11-26",
+    "title": "Approve, block, buy: what agents got permission to do this week",
+    "url": "newsletters/issue-35.html",
+    "language": "he"
+  },
+  {
+    "number": 34,
+    "date": "2026-11-19",
+    "title": "No API, no MCP, no permission",
+    "url": "newsletters/issue-34.html",
+    "language": "he"
+  },
+  {
+    "number": 33,
+    "date": "2026-11-12",
+    "title": "1,000 Agents, and None of Them Works Alone",
+    "url": "newsletters/issue-33.html",
+    "language": "he"
+  },
+  {
+    "number": 32,
+    "date": "2026-11-05",
+    "title": "They Shut Down the Service. The Permission Stayed.",
+    "url": "newsletters/issue-32.html",
+    "language": "he"
+  },
+  {
     "number": 31,
     "date": "2026-10-29",
     "title": "Hardware That Supervises, Text That Commands",
