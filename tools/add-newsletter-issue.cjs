@@ -83,7 +83,7 @@ function readingCopy(html, issue) {
   if (!image) fail('main picture (width=1200) not found');
 
   const left = [/\{\{/, /hs_preview/i, /_hsenc|_hsmi|hsCta|hs-link-id/i, /unsubscribe/i, /View in browser/i, /<script/i, /lipi=/, /utm_/,
-    /\/e3t\/|\/e2t\/|\/events\/public/i, /[\w.+-]+@[\w-]+\.[a-z]{2,}/i].filter(p => p.test(s));
+    /\/e3t\/|\/e2t\/|\/events\/public/i, /[\w.+-]+@(?!\dx\.(?:png|jpe?g|webp|gif)\b)[\w-]+\.[a-z]{2,}/i].filter(p => p.test(s));
   if (left.length) fail('left in the page: ' + left.join(' '));
   return { page: s, image };
 }

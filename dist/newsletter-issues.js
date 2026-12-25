@@ -1,5 +1,12 @@
 window.NEWSLETTER_ISSUES = [
   {
+    "number": 39,
+    "date": "2026-12-24",
+    "title": "The attacker searched the logs for AI keys",
+    "url": "newsletters/issue-39.html",
+    "language": "he"
+  },
+  {
     "number": 38,
     "date": "2026-12-17",
     "title": "My agent wrote a handover doc for its replacement",
